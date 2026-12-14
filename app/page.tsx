@@ -8,6 +8,7 @@ import Gallery from "@/components/sections/Gallery";
 import Faq from "@/components/sections/Faq";
 import Packages from "@/components/sections/Packages";
 import Locations from "@/components/sections/Locations";
+import Reveal from "@/components/sections/Reveal";
 import { pages, sections } from "@/components/types";
 
 const sectionMap: Record<string, ReactNode> = {
@@ -30,8 +31,14 @@ export const metadata = {
 export default function Home() {
   return (
     <main className="flex-1">
-      {pages.home.components.map((block) => (
-        <div key={block.key}>{sectionMap[block.component]}</div>
+      {pages.home.components.map((block, idx) => (
+        <div key={block.key}>
+          {idx === 0 ? (
+            sectionMap[block.component]
+          ) : (
+            <Reveal>{sectionMap[block.component]}</Reveal>
+          )}
+        </div>
       ))}
     </main>
   );
