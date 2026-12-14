@@ -1,0 +1,302 @@
+{
+  "pages": {
+    "home": {
+      "metadata": {
+        "title": "PetCare | Professional Pet Grooming & Complete Pet Care",
+        "description": "Professional pet grooming, wellness, veterinary care, boarding, and daycare services at your doorstep."
+      },
+      "components": [
+        { "key": "HeroSection", "component": "Hero" },
+        { "key": "AboutSection", "component": "About" },
+        { "key": "ServicesSection", "component": "Services" },
+        { "key": "WhyChooseSection", "component": "WhyChoose" },
+        { "key": "TestimonialsSection", "component": "Testimonials" },
+        { "key": "GallerySection", "component": "Gallery" },
+        { "key": "FaqSection", "component": "Faq" },
+        { "key": "PackagesSection", "component": "Packages" },
+        { "key": "LocationsSection", "component": "Locations" }
+      ]
+    }
+  },
+  "sections": {
+    "hero": {
+      "eyebrow": "PET CARE & WELLNESS",
+      "title": "Professional Pet Grooming",
+      "highlight": "at Your Doorstep",
+      "subtitle": "Keep your furry friends clean, healthy, and happy with our expert at-home grooming services.",
+      "features": [
+        { "label": "Hygienic Grooming", "icon": "sparkles" },
+        { "label": "Stress-Free at Home", "icon": "award" },
+        { "label": "Safe & Caring", "icon": "heart" }
+      ],
+      "ctaLabel": "Book a Grooming Session",
+      "ctaHref": "#enquire",
+      "image": "/images/hero.png",
+      "imageAlt": "Professional pet grooming at your doorstep",
+      "form": {
+        "title": "Enquire Now",
+        "subtitle": "Book a session or request a callback",
+        "namePlaceholder": "Your Name",
+        "phonePlaceholder": "Phone Number",
+        "emailPlaceholder": "Email Address",
+        "servicePlaceholder": "Select Service",
+        "services": [
+          "Pet Grooming",
+          "Pet Wellness",
+          "Veterinary Care",
+          "Pet Boarding",
+          "Pet Daycare"
+        ],
+        "cityPlaceholder": "Select City",
+        "cities": ["Delhi", "Mumbai", "Bengaluru", "Hyderabad", "Pune", "Chennai"],
+        "submitLabel": "Send Enquiry"
+      },
+      "breadcrumb": {
+        "homeLabel": "Home",
+        "currentLabel": "Our Services"
+      }
+    },
+    "about": {
+      "eyebrow": "ABOUT US",
+      "title": "Caring for Pets,",
+      "titleHighlight": "Like Family",
+      "description": "We are a dedicated pet care and wellness service, committed to keeping your furry companions healthy, happy, and well-groomed. With a team of trained pet care professionals, we provide safe, compassionate, and personalized care for every pet.",
+      "image": "/images/about-pets.jpg",
+      "imageAlt": "Golden retriever and tabby cat sitting together",
+      "insetImage": "/images/service-vet.jpg",
+      "insetImageAlt": "Veterinary checkup",
+      "highlights": [
+        { "title": "Experienced Pet Care Team", "icon": "paw" },
+        { "title": "Safe & Hygienic Practices", "icon": "shield" },
+        { "title": "Pet-Friendly Environment", "icon": "heart" }
+      ]
+    },
+    "services": {
+      "eyebrow": "OUR SERVICES",
+      "title": "Complete Care for Your",
+      "titleHighlight": "Furry Friends",
+      "subtitle": "From grooming to wellness, we offer a range of professional pet care services to keep your pets healthy, happy, and well cared for.",
+      "items": [
+        {
+          "title": "Pet Grooming",
+          "description": "Bathing, brushing, and styling for a clean, healthy coat.",
+          "image": "/images/service-grooming.jpg"
+        },
+        {
+          "title": "Pet Wellness",
+          "description": "Routine checkups and preventive care for long-term health.",
+          "image": "/images/about-pets.jpg"
+        },
+        {
+          "title": "Pet Nutrition",
+          "description": "Personalized diet and nutrition guidance for your pet.",
+          "image": "/images/hero-dog.jpg"
+        },
+        {
+          "title": "Training & Behavior",
+          "description": "Positive training for good habits and a happier pet.",
+          "image": "/images/service-daycare.jpg"
+        },
+        {
+          "title": "Veterinary Care",
+          "description": "Expert medical care, vaccinations, and health treatments.",
+          "image": "/images/service-vet.jpg"
+        },
+        {
+          "title": "Pet Boarding",
+          "description": "Safe, comfortable, and loving stay while you're away.",
+          "image": "/images/service-grooming.jpg"
+        },
+        {
+          "title": "Pet Daycare",
+          "description": "A fun, supervised space for play, exercise, and socialization.",
+          "image": "/images/service-daycare.jpg"
+        },
+        {
+          "title": "Pet Supplies",
+          "description": "Quality products and essentials for your pet's daily needs.",
+          "image": "/images/about-pets.jpg"
+        }
+      ]
+    },
+    "whyChoose": {
+      "eyebrow": "WHY CHOOSE US",
+      "title": "The Right Care for",
+      "titleHighlight": "Your Beloved Pets",
+      "subtitle": "We go beyond basic care to provide a safe, loving, and professional experience for your furry family members.",
+      "image": "/images/about-pets.jpg",
+      "imageAlt": "Happy dog and cat",
+      "features": [
+        {
+          "title": "Experienced & Caring Team",
+          "description": "Skilled, pet-loving professionals you can trust."
+        },
+        {
+          "title": "Safe & Hygienic Environment",
+          "description": "Clean, secure, and pet-friendly facilities."
+        },
+        {
+          "title": "Personalized Pet Care",
+          "description": "Care tailored to your pet's unique needs and personality."
+        },
+        {
+          "title": "Complete Care Solutions",
+          "description": "From grooming to wellness, all under one roof."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "TESTIMONIALS",
+      "title": "What Pet Parents Say",
+      "titleHighlight": "About Us",
+      "subtitle": "Real stories from our happy clients and their furry companions.",
+      "items": [
+        {
+          "quote": "Absolutely wonderful service! My dog came back clean, happy, and so well-groomed. The team is professional and truly caring.",
+          "name": "Priya Sharma",
+          "role": "Dog Parent",
+          "rating": 5
+        },
+        {
+          "quote": "Great experience! The staff is friendly, the facility is clean, and they really understand pets' needs. Highly recommended!",
+          "name": "Rahul Verma",
+          "role": "Cat Parent",
+          "rating": 5
+        },
+        {
+          "quote": "Reliable and loving care for my pet. From grooming to behavior training, everything has been excellent. My pet always looks forward to visiting!",
+          "name": "Neha Kapoor",
+          "role": "Pet Parent",
+          "rating": 5
+        },
+        {
+          "quote": "The vet consultation and coat care advice completely transformed our cat's fur health. Highly recommend PetCare to every pet parent!",
+          "name": "Ananya Iyer",
+          "role": "Cat Parent",
+          "rating": 5
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "OUR GALLERY",
+      "title": "Moments from Our",
+      "titleHighlight": "Pet Care Journey",
+      "subtitle": "A glimpse into our place, our services, and the happy pets we care for.",
+      "images": [
+        { "src": "/images/about-pets.jpg", "alt": "Golden retriever and cat" },
+        { "src": "/images/service-grooming.jpg", "alt": "Dog bath and grooming" },
+        { "src": "/images/hero-dog.jpg", "alt": "Shih Tzu grooming session" },
+        { "src": "/images/about-pets.jpg", "alt": "Cat relaxing" },
+        { "src": "/images/service-daycare.jpg", "alt": "Corgi playing on grass" },
+        { "src": "/images/service-vet.jpg", "alt": "Veterinary checkup" }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ'S",
+      "title": "Frequently Asked",
+      "titleHighlight": "Questions",
+      "subtitle": "Everything you need to know about our doorstep grooming and pet care services.",
+      "image": "/images/about-pets.jpg",
+      "imageAlt": "Happy dog and cat",
+      "items": [
+        {
+          "question": "What services do you offer?",
+          "answer": "We offer doorstep pet grooming, wellness checks, nutrition guidance, behavior training, veterinary consultations, boarding, daycare, and pet supplies."
+        },
+        {
+          "question": "Do I need to book an appointment in advance?",
+          "answer": "Yes, we recommend booking at least 24 hours in advance so we can assign a certified stylist or specialist at your preferred time slot."
+        },
+        {
+          "question": "Are your facilities and tools hygienic?",
+          "answer": "Absolutely. All grooming tools are sanitized before and after every session, and we use only vet-approved, pet-safe shampoos and conditioners."
+        },
+        {
+          "question": "Do you care for both dogs and cats?",
+          "answer": "Yes! Our team is trained to handle both dogs and cats of all breeds, sizes, and temperaments with patience and care."
+        },
+        {
+          "question": "What should I bring for my pet's stay?",
+          "answer": "For boarding or daycare, please share your pet's vaccination record, regular food, and any favorite toy or blanket to keep them comfortable."
+        }
+      ]
+    },
+    "packages": {
+      "eyebrow": "PRICING PACKAGES",
+      "title": "Flexible Care Packages for",
+      "titleHighlight": "Your Pets",
+      "subtitle": "Choose a plan that suits your pet's needs and lifestyle.",
+      "items": [
+        {
+          "name": "Basic Care",
+          "subtitle": "Essential care for your pet's well-being.",
+          "price": "$39",
+          "period": "/ Week",
+          "features": [
+            "Daily Feeding & Fresh Water",
+            "Basic Grooming",
+            "Playtime & Exercise",
+            "Health & Wellness Check"
+          ],
+          "ctaLabel": "Choose Plan"
+        },
+        {
+          "name": "Premium Care",
+          "subtitle": "Complete care with extra attention.",
+          "price": "$69",
+          "period": "/ Week",
+          "popular": true,
+          "popularLabel": "Most Popular",
+          "features": [
+            "Everything in Basic Care",
+            "Bath & Full Grooming",
+            "Training & Behavior Support",
+            "Regular Health Monitoring"
+          ],
+          "ctaLabel": "Choose Plan"
+        },
+        {
+          "name": "Elite Care",
+          "subtitle": "All-inclusive care for ultimate comfort.",
+          "price": "$99",
+          "period": "/ Week",
+          "features": [
+            "Everything in Premium Care",
+            "Personalized Care & Attention",
+            "Vet Coordination (if needed)",
+            "Priority Booking & Support"
+          ],
+          "ctaLabel": "Choose Plan"
+        }
+      ]
+    },
+    "locations": {
+      "eyebrow": "OUR LOCATIONS",
+      "title": "Pet Care Services in",
+      "titleHighlight": "Your City",
+      "subtitle": "Find our trusted pet care services near you.",
+      "cities": [
+        "Delhi",
+        "Gurgaon",
+        "Noida",
+        "Ghaziabad",
+        "Faridabad",
+        "Hyderabad",
+        "Mumbai",
+        "Bangalore",
+        "Chennai",
+        "Kolkata",
+        "Pune",
+        "Ahmedabad",
+        "Dubai",
+        "Singapore",
+        "London",
+        "New York",
+        "Toronto",
+        "Sydney",
+        "Melbourne",
+        "Paris"
+      ]
+    }
+  }
+}
